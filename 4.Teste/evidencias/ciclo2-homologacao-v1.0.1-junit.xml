@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Oficina Maverick - API" tests="41" time="3.912">
+  <testsuite name="UC01 - Login / Login com senha errada (401)" id="81b89a59-1710-4dd5-9258-ca7499279907" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="1.366">
+    <testcase name="Status 401" time="1.366" classname="Uc01LoginLoginComSenhaErrada401"/>
+  </testsuite>
+  <testsuite name="UC01 - Login / Acesso sem token (401)" id="bfb4b273-6392-42ad-a1e9-c1047fffabf0" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.070">
+    <testcase name="Status 401" time="0.070" classname="Uc01LoginAcessoSemToken401"/>
+  </testsuite>
+  <testsuite name="UC01 - Login / Login do gestor" id="4676a09c-6a59-4522-9d72-ba9a0a127864" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.221">
+    <testcase name="Status 200" time="0.221" classname="Uc01LoginLoginDoGestor"/>
+    <testcase name="cargo = GESTOR" time="0.221" classname="Uc01LoginLoginDoGestor"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Cadastrar funcionario" id="685b6489-71ef-4484-b5c4-9ef2e0206fad" timestamp="2026-11-30T18:49:08.382Z" tests="3" failures="0" errors="0" time="0.283">
+    <testcase name="Status 201" time="0.283" classname="Uc09FuncionariosCadastrarFuncionario"/>
+    <testcase name="cargo = FUNCIONARIO" time="0.283" classname="Uc09FuncionariosCadastrarFuncionario"/>
+    <testcase name="senha nao aparece na resposta" time="0.283" classname="Uc09FuncionariosCadastrarFuncionario"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Cadastrar com login repetido (400)" id="f82a43ca-75cd-4168-8a67-41f8f877407a" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.038">
+    <testcase name="Status 400" time="0.038" classname="Uc09FuncionariosCadastrarComLoginRepetido400"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Listar funcionarios" id="b7488904-3955-4715-abbe-ab3af3643491" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.125">
+    <testcase name="Status 200" time="0.125" classname="Uc09FuncionariosListarFuncionarios"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Buscar funcionario por nome" id="2b6afd8b-4d86-4e8a-bdcc-2831a22d96fe" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.041">
+    <testcase name="Status 200" time="0.041" classname="Uc09FuncionariosBuscarFuncionarioPorNome"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Atualizar funcionario (senha em branco mantem a atual)" id="525e646d-7ef4-4c54-a8a1-1af06d13fbcb" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.074">
+    <testcase name="Status 200" time="0.074" classname="Uc09FuncionariosAtualizarFuncionarioSenhaEmBrancoMantemAAtual"/>
+    <testcase name="nome = Joao Pereira Lima" time="0.074" classname="Uc09FuncionariosAtualizarFuncionarioSenhaEmBrancoMantemAAtual"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Login do funcionario (senha antiga continua valendo)" id="ef8074c3-e0ce-4015-b393-dcedb1bff0c4" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.090">
+    <testcase name="Status 200" time="0.090" classname="Uc09FuncionariosLoginDoFuncionarioSenhaAntigaContinuaValendo"/>
+    <testcase name="cargo = FUNCIONARIO" time="0.090" classname="Uc09FuncionariosLoginDoFuncionarioSenhaAntigaContinuaValendo"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Funcionario tenta gerenciar funcionarios (403)" id="f9a03aa8-9a8b-4e14-b10f-382b386efac5" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.012">
+    <testcase name="Status 403" time="0.012" classname="Uc09FuncionariosFuncionarioTentaGerenciarFuncionarios403"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Funcionario tenta gerar relatorio (403)" id="5a9d0cc4-38a8-44e8-8eb3-9dd9efd44c21" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.010">
+    <testcase name="Status 403" time="0.010" classname="Uc09FuncionariosFuncionarioTentaGerarRelatorio403"/>
+  </testsuite>
+  <testsuite name="UC09 - Funcionarios / Funcionario pode ver clientes (200)" id="5358d21f-0ce8-44c8-a1c1-9424ede74d49" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.023">
+    <testcase name="Status 200" time="0.023" classname="Uc09FuncionariosFuncionarioPodeVerClientes200"/>
+  </testsuite>
+  <testsuite name="UC07 - Clientes / Cadastrar cliente" id="0b85033e-5d9d-467a-8ad7-4f4c62cfb465" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.085">
+    <testcase name="Status 201" time="0.085" classname="Uc07ClientesCadastrarCliente"/>
+  </testsuite>
+  <testsuite name="UC07 - Clientes / Cadastrar cliente invalido (400)" id="0855bf41-073e-4156-baee-2d347ae71133" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.046">
+    <testcase name="Status 400" time="0.046" classname="Uc07ClientesCadastrarClienteInvalido400"/>
+  </testsuite>
+  <testsuite name="UC07 - Clientes / Buscar cliente por nome" id="37b862e9-7b09-4a04-a251-b3917ffe2aba" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.060">
+    <testcase name="Status 200" time="0.060" classname="Uc07ClientesBuscarClientePorNome"/>
+  </testsuite>
+  <testsuite name="UC07 - Clientes / Atualizar cliente" id="3723040e-413b-412e-8431-295febab77af" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.063">
+    <testcase name="Status 200" time="0.063" classname="Uc07ClientesAtualizarCliente"/>
+    <testcase name="nome = Maria Silva Souza" time="0.063" classname="Uc07ClientesAtualizarCliente"/>
+  </testsuite>
+  <testsuite name="UC02 - Produtos / Cadastrar produto" id="bfc43066-1813-443a-a067-df33acbb3ea3" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.078">
+    <testcase name="Status 201" time="0.078" classname="Uc02ProdutosCadastrarProduto"/>
+  </testsuite>
+  <testsuite name="UC02 - Produtos / Listar produtos" id="b771d9f5-c3aa-4430-a551-4aea7d34bb84" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.040">
+    <testcase name="Status 200" time="0.040" classname="Uc02ProdutosListarProdutos"/>
+  </testsuite>
+  <testsuite name="UC03 - Servicos / Cadastrar servico" id="2ef94664-173e-4ecb-83a9-51381c0bc95c" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.048">
+    <testcase name="Status 201" time="0.048" classname="Uc03ServicosCadastrarServico"/>
+  </testsuite>
+  <testsuite name="UC03 - Servicos / Vincular produto ao servico (usa 2 ceras)" id="4bb283c9-6fa9-4c8d-892e-75b1733c91fc" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.103">
+    <testcase name="Status 201" time="0.103" classname="Uc03ServicosVincularProdutoAoServicoUsa2Ceras"/>
+  </testsuite>
+  <testsuite name="UC03 - Servicos / Produtos do servico" id="5a37a0ff-9d2a-409f-b206-cdd6bf01611f" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.046">
+    <testcase name="Status 200" time="0.046" classname="Uc03ServicosProdutosDoServico"/>
+  </testsuite>
+  <testsuite name="UC04 - Agendamentos / Agendar servico" id="5844fe80-047f-44c7-9ebf-79708505e1d9" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.061">
+    <testcase name="Status 201" time="0.061" classname="Uc04AgendamentosAgendarServico"/>
+    <testcase name="status = AGENDADO" time="0.061" classname="Uc04AgendamentosAgendarServico"/>
+  </testsuite>
+  <testsuite name="UC04 - Agendamentos / Agendar no passado (400)" id="d2f41cd0-64cc-4c75-8804-017a7ae1e618" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.014">
+    <testcase name="Status 400" time="0.014" classname="Uc04AgendamentosAgendarNoPassado400"/>
+  </testsuite>
+  <testsuite name="UC04 - Agendamentos / Agendamentos do cliente" id="eec844b0-8117-4909-911b-62d513e4ce79" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.041">
+    <testcase name="Status 200" time="0.041" classname="Uc04AgendamentosAgendamentosDoCliente"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Abrir OS a partir do agendamento" id="a3a4b66b-dcf4-480d-a771-b910454b9b7a" timestamp="2026-11-30T18:49:08.382Z" tests="3" failures="0" errors="0" time="0.070">
+    <testcase name="Status 201" time="0.070" classname="Uc05OrdensDeServicoAbrirOsAPartirDoAgendamento"/>
+    <testcase name="status = ABERTA" time="0.070" classname="Uc05OrdensDeServicoAbrirOsAPartirDoAgendamento"/>
+    <testcase name="valorTotal = 150" time="0.070" classname="Uc05OrdensDeServicoAbrirOsAPartirDoAgendamento"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Abrir OS repetida (400)" id="02a6cb14-f0fc-4e3c-ba76-57d3291a9a61" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.033">
+    <testcase name="Status 400" time="0.033" classname="Uc05OrdensDeServicoAbrirOsRepetida400"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Iniciar OS" id="c49bbbca-287b-4cae-89bc-2c3b08121391" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.057">
+    <testcase name="Status 200" time="0.057" classname="Uc05OrdensDeServicoIniciarOs"/>
+    <testcase name="status = EM_ANDAMENTO" time="0.057" classname="Uc05OrdensDeServicoIniciarOs"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Concluir OS (baixa no estoque)" id="281c654b-6266-40a4-9404-14da1fb16def" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.058">
+    <testcase name="Status 200" time="0.058" classname="Uc05OrdensDeServicoConcluirOsBaixaNoEstoque"/>
+    <testcase name="status = CONCLUIDA" time="0.058" classname="Uc05OrdensDeServicoConcluirOsBaixaNoEstoque"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Movimentacoes de estoque da OS" id="55bb9eba-82d8-4adb-a1ee-816d63eb3b95" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.037">
+    <testcase name="Status 200" time="0.037" classname="Uc05OrdensDeServicoMovimentacoesDeEstoqueDaOs"/>
+  </testsuite>
+  <testsuite name="UC05 - Ordens de Servico / Estoque do produto caiu de 10 para 8" id="15c506da-1787-4cc0-9311-e985a0837136" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.016">
+    <testcase name="Status 200" time="0.016" classname="Uc05OrdensDeServicoEstoqueDoProdutoCaiuDe10Para8"/>
+    <testcase name="estoque = 8" time="0.016" classname="Uc05OrdensDeServicoEstoqueDoProdutoCaiuDe10Para8"/>
+  </testsuite>
+  <testsuite name="UC06 - Pagamentos / Pagar R$ 100 da OS" id="05edf07d-422e-4947-a86b-c5f75612f68a" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.067">
+    <testcase name="Status 201" time="0.067" classname="Uc06PagamentosPagarR100DaOs"/>
+  </testsuite>
+  <testsuite name="UC06 - Pagamentos / Pagar R$ 80 (passa do saldo de R$ 50) (400)" id="76c768fc-2a85-4821-b40c-827ab871eb8b" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.036">
+    <testcase name="Status 400" time="0.036" classname="Uc06PagamentosPagarR80PassaDoSaldoDeR50400"/>
+  </testsuite>
+  <testsuite name="UC06 - Pagamentos / Pagar o saldo de R$ 50" id="ca1fb67a-ca2a-4c95-9007-f94eb2d13e74" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.060">
+    <testcase name="Status 201" time="0.060" classname="Uc06PagamentosPagarOSaldoDeR50"/>
+  </testsuite>
+  <testsuite name="UC06 - Pagamentos / Pagamentos da OS" id="94e4a9ba-259e-4afd-a1d4-d2d9128aaabc" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.028">
+    <testcase name="Status 200" time="0.028" classname="Uc06PagamentosPagamentosDaOs"/>
+    <testcase name="2 pagamentos" time="0.028" classname="Uc06PagamentosPagamentosDaOs"/>
+  </testsuite>
+  <testsuite name="UC06 - Gastos / Registrar gasto (despesa) do gestor" id="0f4f1dd5-8e70-4adf-83b5-17b6ceb73cb6" timestamp="2026-11-30T18:49:08.382Z" tests="3" failures="0" errors="0" time="0.057">
+    <testcase name="Status 201" time="0.057" classname="Uc06GastosRegistrarGastoDespesaDoGestor"/>
+    <testcase name="categoria Luz e valor 150" time="0.057" classname="Uc06GastosRegistrarGastoDespesaDoGestor"/>
+    <testcase name="data preenchida com o dia atual" time="0.057" classname="Uc06GastosRegistrarGastoDespesaDoGestor"/>
+  </testsuite>
+  <testsuite name="UC06 - Gastos / Registrar gasto invalido (400)" id="7e25a37d-587f-4022-8468-c9976526ec4d" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.030">
+    <testcase name="Status 400" time="0.030" classname="Uc06GastosRegistrarGastoInvalido400"/>
+    <testcase name="aponta categoria e valor" time="0.030" classname="Uc06GastosRegistrarGastoInvalido400"/>
+  </testsuite>
+  <testsuite name="UC06 - Gastos / Listar gastos" id="a4a29c33-3806-4bfb-994b-8c3572d3a769" timestamp="2026-11-30T18:49:08.382Z" tests="2" failures="0" errors="0" time="0.053">
+    <testcase name="Status 200" time="0.053" classname="Uc06GastosListarGastos"/>
+    <testcase name="lista contem o gasto registrado" time="0.053" classname="Uc06GastosListarGastos"/>
+  </testsuite>
+  <testsuite name="UC06 - Gastos / Funcionario tenta registrar gasto (403)" id="f838ce7e-1db1-49f9-bac3-e78f947cdc6a" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.022">
+    <testcase name="Status 403" time="0.022" classname="Uc06GastosFuncionarioTentaRegistrarGasto403"/>
+  </testsuite>
+  <testsuite name="UC06 - Gastos / Funcionario tenta listar gastos (403)" id="c7e427c3-1ed6-48a0-920b-25f7a2214159" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.015">
+    <testcase name="Status 403" time="0.015" classname="Uc06GastosFuncionarioTentaListarGastos403"/>
+  </testsuite>
+  <testsuite name="UC08 - Relatorios / Gerar relatorio GERAL" id="88ec61be-25cf-4d78-8990-33f629d2731b" timestamp="2026-11-30T18:49:08.382Z" tests="3" failures="0" errors="0" time="0.204">
+    <testcase name="Status 201" time="0.204" classname="Uc08RelatoriosGerarRelatorioGeral"/>
+    <testcase name="tem as 4 partes" time="0.204" classname="Uc08RelatoriosGerarRelatorioGeral"/>
+    <testcase name="financeiro traz gastos e saldo" time="0.204" classname="Uc08RelatoriosGerarRelatorioGeral"/>
+  </testsuite>
+  <testsuite name="UC08 - Relatorios / Historico de relatorios" id="a59a3609-1d41-4ac8-976a-fed95a3a1a87" timestamp="2026-11-30T18:49:08.382Z" tests="1" failures="0" errors="0" time="0.031">
+    <testcase name="Status 200" time="0.031" classname="Uc08RelatoriosHistoricoDeRelatorios"/>
+  </testsuite>
+</testsuites>
